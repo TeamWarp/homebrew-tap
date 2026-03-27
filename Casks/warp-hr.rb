@@ -3,7 +3,7 @@ cask "warp-hr" do
   name "warp-hr"
   desc "The official CLI for Warp"
   homepage "https://warp.co"
-  version "0.2.1"
+  version "0.3.0"
 
   livecheck do
     skip "Auto-generated on release."
@@ -18,22 +18,22 @@ cask "warp-hr" do
   on_macos do
     on_intel do
       url "https://github.com/TeamWarp/warp-cli/releases/download/v#{version}/warp-hr_#{version}_macos_amd64.zip"
-      sha256 "ba3a3197d6d3b08107b56254d7fe384155726d731f0599fdcf96935123783b10"
+      sha256 "b20e2f3aea37cc01f00167f7cfde4f9d0208cbc81b38ed0067cedc6db7bbbc07"
     end
     on_arm do
       url "https://github.com/TeamWarp/warp-cli/releases/download/v#{version}/warp-hr_#{version}_macos_arm64.zip"
-      sha256 "f1e42d9b4b66d87b9666186322d85ce0a4ed3a50b890f19d49f29cabad81030a"
+      sha256 "ecff0817767fe1e3da318149ea24e699e609eaa48c80c2606472fd8bc9bface8"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/TeamWarp/warp-cli/releases/download/v#{version}/warp-hr_#{version}_linux_amd64.tar.gz"
-      sha256 "af11529bf1e1feca1ffb99a353f774d2f1ab16e8672b48648ec14da11be32f36"
+      sha256 "0b33811ff81470d7dfbf8249f5f55fdbd5e7eb344bd325614ef1f6cc82596a78"
     end
     on_arm do
       url "https://github.com/TeamWarp/warp-cli/releases/download/v#{version}/warp-hr_#{version}_linux_arm64.tar.gz"
-      sha256 "07b75afe5ce08b198168437b9acf90978666c56e353980aca2c01f547e6ab345"
+      sha256 "cb59034c4d1a3f20e2922eb5f1ff2385f59b71acdbc61f27f5daeb660a699822"
     end
   end
 
